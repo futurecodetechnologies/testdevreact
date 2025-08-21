@@ -1,0 +1,62 @@
+/* White box for file list */
+.filelist-box {
+  background-color: white;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  width: 600px;
+  max-height: 80vh;
+  overflow-y: auto;
+  text-align: center;
+}
+
+/* Heading */
+.filelist-box h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* File list styles */
+.file-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.file-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f7f7f7;
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  transition: 0.3s;
+}
+
+.file-item:hover {
+  background-color: #e0e0ff;
+}
+
+.file-info {
+  display: flex;
+  gap: 8px;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Download button */
+.download-btn {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2575fc;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.download-btn:hover {
+  background-color: #1a5cd6;
+}
